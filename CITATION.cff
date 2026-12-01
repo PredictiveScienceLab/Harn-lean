@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: >-
+  If you use this formalization, please cite the paper it accompanies.
+type: software
+title: >-
+  Harn-lean: a Lean 4 formalization of "A Compositional Theory of Agent
+  Harnesses"
+abstract: >-
+  A Lean 4 formalization, built on Mathlib, of the paper "A Compositional
+  Theory of Agent Harnesses": polynomial interfaces and lenses, the category
+  Harn of agent harnesses with its operations, and the harness constructions
+  of the paper, with every numbered result proved.
+authors:
+  - family-names: Reimer
+    given-names: Maurice
+    affiliation: School of Mechanical Engineering, Purdue University
+  - family-names: Bilionis
+    given-names: Ilias
+    affiliation: School of Mechanical Engineering, Purdue University
+version: 1.0.0
+license: Apache-2.0
+repository-code: "https://github.com/PredictiveScienceLab/Harn-lean"
+contact:
+  - family-names: Bilionis
+    given-names: Ilias
+    affiliation: School of Mechanical Engineering, Purdue University
+keywords:
+  - Lean 4
+  - Mathlib
+  - formalization
+  - category theory
+  - polynomial functors
+  - agent harnesses
+preferred-citation:
+  type: unpublished
+  title: A Compositional Theory of Agent Harnesses
+  authors:
+    - family-names: Reimer
+      given-names: Maurice
+    - family-names: Bilionis
+      given-names: Ilias
+  year: 2026
+  doi: 10.5281/zenodo.24202617
+  notes: Preprint

@@ -1,0 +1,77 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Harn-lean: a Lean 4 formalization of \"A Compositional Theory of Agent Harnesses\"",
+  "description": "A Lean 4 formalization, built on Mathlib, of the paper \"A Compositional Theory of Agent Harnesses\": polynomial interfaces and lenses, the category Harn of agent harnesses with its operations, and the harness constructions of the paper, with every numbered result proved.",
+  "version": "1.0.0",
+  "license": "https://spdx.org/licenses/Apache-2.0",
+  "codeRepository": "https://github.com/PredictiveScienceLab/Harn-lean",
+  "programmingLanguage": {
+    "@type": "schema:ComputerLanguage",
+    "name": "Lean",
+    "version": "4.19.0",
+    "url": "https://lean-lang.org"
+  },
+  "softwareRequirements": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Mathlib",
+      "version": "v4.19.0",
+      "codeRepository": "https://github.com/leanprover-community/mathlib4"
+    }
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Maurice",
+      "familyName": "Reimer",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "School of Mechanical Engineering, Purdue University"
+      }
+    },
+    {
+      "@type": "Person",
+      "givenName": "Ilias",
+      "familyName": "Bilionis",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "School of Mechanical Engineering, Purdue University"
+      }
+    }
+  ],
+  "maintainer": {
+    "@type": "Person",
+    "givenName": "Ilias",
+    "familyName": "Bilionis",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "School of Mechanical Engineering, Purdue University"
+    }
+  },
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formalization",
+    "category theory",
+    "polynomial functors",
+    "agent harnesses"
+  ],
+  "referencePublication": {
+    "@type": "schema:ScholarlyArticle",
+    "name": "A Compositional Theory of Agent Harnesses",
+    "author": [
+      {
+        "@type": "Person",
+        "givenName": "Maurice",
+        "familyName": "Reimer"
+      },
+      {
+        "@type": "Person",
+        "givenName": "Ilias",
+        "familyName": "Bilionis"
+      }
+    ],
+    "identifier": "https://doi.org/10.5281/zenodo.24202617"
+  }
+}

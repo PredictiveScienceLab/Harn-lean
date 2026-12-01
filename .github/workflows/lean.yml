@@ -1,0 +1,29 @@
+name: Lean
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      # Installs the toolchain pinned in lean-toolchain, downloads the Mathlib
+      # cache, and runs `lake build` on the default target. lakefile.toml sets
+      # no test or lint driver, so the action skips `lake test` and `lake lint`.
+      - uses: leanprover/lean-action@v1
+        with:
+          # Any warning fails the build.
+          build-args: "--wfail"
+
+      # lean-action leaves `lake` on PATH for the rest of the job.
+      # Audit.lean checks the axioms and exits non-zero on failure.
+      - name: Audit axioms
+        run: lake env lean Audit.lean
